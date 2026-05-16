@@ -1,0 +1,7 @@
+{
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 465,
+  "sender": "your_email@gmail.com",
+  "password": "Gmail 앱 비밀번호 16자리 (띄어쓰기 없이)",
+  "recipients": ["kelin1575@gmail.com"]
+}

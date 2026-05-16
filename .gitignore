@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# 자동 생성 리포트 (민감 정보 포함 가능)
+reports/*.csv
+reports/*.md
+
+# 환경변수 / 인증 정보
+.env
+*.json
+!email_cfg_sample.json
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 임시 파일
+_debug_*.py
+*.tmp
